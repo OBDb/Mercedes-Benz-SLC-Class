@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222071
+test_cases:
+- expected_values:
+    SLC_FUEL_RAIL_P: 1080.21929
+  response: '7E8056220710871'
