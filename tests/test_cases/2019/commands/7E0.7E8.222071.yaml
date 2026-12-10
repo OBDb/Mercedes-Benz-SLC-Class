@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SLC_FUEL_RAIL_P: 1080.21929
   response: '7E8056220710871'
+- expected_values:
+    SLC_FUEL_RAIL_P: 11297.06426
+  response: '7E8056220715848'
